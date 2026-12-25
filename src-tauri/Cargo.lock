@@ -5757,7 +5757,7 @@ dependencies = [
 [[package]]
 name = "rawler"
 version = "0.8.0"
-source = "git+https://github.com/dnglab/dnglab.git?rev=70760326b5a4b1bebbf1b65267481462f1a03a32#70760326b5a4b1bebbf1b65267481462f1a03a32"
+source = "git+https://github.com/sjug/dnglab.git?rev=08ca98df100da806eaf604641d297ee043f7cfba#08ca98df100da806eaf604641d297ee043f7cfba"
 dependencies = [
  "backtrace",
  "bitstream-io",
@@ -5785,6 +5785,7 @@ dependencies = [
  "rustc_version",
  "serde",
  "thiserror 2.0.21",
+ "ticoraw",
  "toml 0.8.23",
  "uuid",
  "weezl",
@@ -7512,6 +7513,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1ad99c4c6d32803332c548b1af0540b357b3f5fc0be8f6c6bfe8b2e6ae784070"
 dependencies = [
  "cfg-if",
+]
+
+[[package]]
+name = "ticoraw"
+version = "0.3.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6ac4e7c28c2a2455f517d031cb3bb281b3703d86d8cb5e91ce147580c5344001"
+dependencies = [
+ "rayon",
 ]
 
 [[package]]
